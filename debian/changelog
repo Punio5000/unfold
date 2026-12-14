@@ -1,3 +1,9 @@
+unfold (1.0.8) adrien; urgency=medium
+
+  * l10n: Update translations
+
+ -- Clement Lefebvre <root@linuxmint.com>  Mon, 14 Dec 2026 13:15:55 +0000
+
 unfold (1.0.7) adrien; urgency=medium
 
   * sevenzip: Fix archive creation with file names starting with - or @
