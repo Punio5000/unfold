@@ -7,33 +7,29 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-10-12 17:06+0100\n"
-"PO-Revision-Date: 2026-10-13 22:30+0000\n"
+"POT-Creation-Date: 2026-12-07 13:57+0000\n"
+"PO-Revision-Date: 2026-12-07 14:18+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese <pt@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: pt\n"
 
-#: data/org.x.unfold.desktop.in:2
-msgid "Unfold"
-msgstr "Unfold"
-
-#: data/org.x.unfold.desktop.in:3
+#: data/org.x.unfold.desktop.in:2 unfold/window.py:107 unfold/window.py:116
 msgid "Archive Manager"
 msgstr "Gestor de arquivos"
 
-#: data/org.x.unfold.desktop.in:4 unfold/application.py:159
+#: data/org.x.unfold.desktop.in:3 unfold/application.py:147
 msgid "Create, browse and extract archives"
 msgstr "Criar, explorar e extrair arquivos"
 
-#: data/org.x.unfold.desktop.in:10
-msgid "archive;zip;tar;7z;rar;compress;extract;unzip;"
-msgstr "arquivo;zip;tar;7z;rar;comprimir;extrair;descompactar;"
+#: data/org.x.unfold.desktop.in:9
+msgid "unfold;archive;zip;tar;7z;rar;compress;extract;unzip;"
+msgstr "unfold;descompactar;arquivar;zip;tar;7z;rar;comprimir;extrair;unzip;"
 
 #: data/nemo/unfold-compress.nemo_action.in:2
 msgid "Compress..."
@@ -59,17 +55,17 @@ msgstr "Extrair para…"
 msgid "Extract the selected archive"
 msgstr "Extrair o arquivo selecionado"
 
-#: unfold/application.py:125 unfold/window.py:408
+#: unfold/application.py:123 unfold/window.py:407
 msgid "Extract to"
 msgstr "Extrair para"
 
-#: unfold/application.py:126 unfold/dialogs.py:23 unfold/dialogs.py:37
-#: unfold/dialogs.py:50 unfold/dialogs.py:65 unfold/dialogs.py:106
-#: unfold/dialogs.py:192 unfold/window.py:358 unfold/window.py:410
+#: unfold/application.py:124 unfold/dialogs.py:23 unfold/dialogs.py:37
+#: unfold/dialogs.py:50 unfold/dialogs.py:69 unfold/dialogs.py:130
+#: unfold/dialogs.py:216 unfold/window.py:357 unfold/window.py:409
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: unfold/application.py:126 unfold/window.py:126 unfold/window.py:410
+#: unfold/application.py:124 unfold/window.py:125 unfold/window.py:409
 msgid "Extract"
 msgstr "Extrair"
 
@@ -92,7 +88,7 @@ msgstr "Quer substituí-los pelos que estão no arquivo?"
 msgid "Skip"
 msgstr "Ignorar"
 
-#: unfold/dialogs.py:38 unfold/dialogs.py:294
+#: unfold/dialogs.py:38 unfold/dialogs.py:320
 msgid "Replace"
 msgstr "Substituir"
 
@@ -112,108 +108,108 @@ msgstr "Este arquivo está protegido por uma palavra-passe."
 msgid "OK"
 msgstr "OK"
 
-#: unfold/dialogs.py:104
+#: unfold/dialogs.py:128
 msgid "Create Archive"
 msgstr "Criar arquivo"
 
-#: unfold/dialogs.py:107
+#: unfold/dialogs.py:131
 msgid "Create"
 msgstr "Criar"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Files…"
 msgstr "Adicionar ficheiros…"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Folder…"
 msgstr "Adicionar pasta…"
 
-#: unfold/dialogs.py:134
+#: unfold/dialogs.py:158
 msgid "Remove"
 msgstr "Remover"
 
-#: unfold/dialogs.py:148
+#: unfold/dialogs.py:172
 msgid "Select a folder"
 msgstr "Selecionar uma pasta"
 
-#: unfold/dialogs.py:152
+#: unfold/dialogs.py:176
 msgid "Optional"
 msgstr "Opcional"
 
-#: unfold/dialogs.py:153
+#: unfold/dialogs.py:177
 msgid "Show"
 msgstr "Mostrar"
 
-#: unfold/dialogs.py:159
+#: unfold/dialogs.py:183
 msgid "Password"
 msgstr "Palavra-passe"
 
-#: unfold/dialogs.py:160 unfold/window.py:202
+#: unfold/dialogs.py:184 unfold/window.py:202
 msgid "Name"
 msgstr "Nome"
 
-#: unfold/dialogs.py:160
+#: unfold/dialogs.py:184
 msgid "Format"
 msgstr "Formato"
 
-#: unfold/dialogs.py:161
+#: unfold/dialogs.py:185
 msgid "Location"
 msgstr "Localização"
 
-#: unfold/dialogs.py:192
+#: unfold/dialogs.py:216
 msgid "Add"
 msgstr "Adicionar"
 
-#: unfold/dialogs.py:198
+#: unfold/dialogs.py:222
 msgid "Add Files"
 msgstr "Adicionar ficheiros"
 
-#: unfold/dialogs.py:201
+#: unfold/dialogs.py:225
 msgid "Add Folder"
 msgstr "Adicionar pasta"
 
-#: unfold/dialogs.py:258
+#: unfold/dialogs.py:282
 msgid "Could not open the archive"
 msgstr "Não foi possível abrir o arquivo"
 
-#: unfold/dialogs.py:263
+#: unfold/dialogs.py:287
 msgid "Opening"
 msgstr "A abrir"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "Wrong password"
 msgstr "Palavra-passe incorreta"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "The password was not accepted."
 msgstr "A palavra-passe não foi aceite."
 
-#: unfold/dialogs.py:276
+#: unfold/dialogs.py:301
 msgid "Could not extract"
 msgstr "Não foi possível extrair"
 
-#: unfold/dialogs.py:281
+#: unfold/dialogs.py:306
 msgid "Extracting"
 msgstr "A extrair"
 
-#: unfold/dialogs.py:293
+#: unfold/dialogs.py:319
 #, python-format
 msgid "“%s” already exists"
 msgstr "\"%s\" já existe"
 
-#: unfold/dialogs.py:294
+#: unfold/dialogs.py:320
 msgid "Do you want to replace it?"
 msgstr "Quer substituí-lo?"
 
-#: unfold/dialogs.py:302
+#: unfold/dialogs.py:328
 msgid "Could not create the archive"
 msgstr "Não foi possível criar o arquivo"
 
-#: unfold/dialogs.py:307
+#: unfold/dialogs.py:333
 msgid "Creating"
 msgstr "A criar"
 
-#: unfold/sevenzip.py:70
+#: unfold/sevenzip.py:98
 msgid ""
 "This archive uses a compression method that 7-Zip cannot read.\n"
 "For rar archives, install the 7zip-rar package."
@@ -281,11 +277,11 @@ msgstr "Pasta"
 msgid "Binary"
 msgstr "Binário"
 
-#: unfold/window.py:119
+#: unfold/window.py:118
 msgid "About"
 msgstr "Acerca"
 
-#: unfold/window.py:121
+#: unfold/window.py:120
 msgid "Quit"
 msgstr "Sair"
 
@@ -335,31 +331,31 @@ msgid_plural "%d items"
 msgstr[0] "%d item"
 msgstr[1] "%d itens"
 
-#: unfold/window.py:356
+#: unfold/window.py:355
 msgid "Open Archive"
 msgstr "Abrir arquivo"
 
-#: unfold/window.py:358
+#: unfold/window.py:357
 msgid "Open"
 msgstr "Abrir"
 
-#: unfold/window.py:360
+#: unfold/window.py:359
 msgid "Archives"
 msgstr "Arquivos"
 
-#: unfold/window.py:364
+#: unfold/window.py:363
 msgid "All files"
 msgstr "Todos os ficheiros"
 
-#: unfold/window.py:403
+#: unfold/window.py:402
 msgid "Could not open the file"
 msgstr "Não foi possível abrir o ficheiro"
 
-#: unfold/window.py:414
+#: unfold/window.py:413
 #, python-format
 msgid "Extract into a folder named “%s”"
 msgstr "Extrair para uma pasta chamada \"%s\""
 
-#: unfold/window.py:436
+#: unfold/window.py:435
 msgid "Could not open the folder"
 msgstr "Não foi possível abrir a pasta"

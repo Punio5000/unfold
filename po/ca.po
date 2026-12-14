@@ -7,34 +7,30 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-10-12 17:06+0100\n"
-"PO-Revision-Date: 2026-10-21 10:17+0000\n"
+"POT-Creation-Date: 2026-12-07 13:57+0000\n"
+"PO-Revision-Date: 2026-12-08 18:33+0000\n"
 "Last-Translator: Isidro Pisa <isidro@pisa.red>\n"
 "Language-Team: Catalan <ca@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: data/org.x.unfold.desktop.in:2
-msgid "Unfold"
-msgstr "Unfold"
-
-#: data/org.x.unfold.desktop.in:3
+#: data/org.x.unfold.desktop.in:2 unfold/window.py:107 unfold/window.py:116
 msgid "Archive Manager"
 msgstr "Gestor d'arxius"
 
-#: data/org.x.unfold.desktop.in:4 unfold/application.py:159
+#: data/org.x.unfold.desktop.in:3 unfold/application.py:147
 msgid "Create, browse and extract archives"
 msgstr "Crea, explora i extreu arxius"
 
-#: data/org.x.unfold.desktop.in:10
-msgid "archive;zip;tar;7z;rar;compress;extract;unzip;"
+#: data/org.x.unfold.desktop.in:9
+msgid "unfold;archive;zip;tar;7z;rar;compress;extract;unzip;"
 msgstr ""
-"arxiu;arxivar;comprimir;extreure;archive;zip;tar;7z;rar;compress;extract;unzi"
-"p;"
+"desplegar; arxivar; zip; tar; 7z; rar; comprimir; extreure; "
+"descomprimir;unzip;"
 
 #: data/nemo/unfold-compress.nemo_action.in:2
 msgid "Compress..."
@@ -60,17 +56,17 @@ msgstr "Extreu a..."
 msgid "Extract the selected archive"
 msgstr "Extreu l'arxiu seleccionat"
 
-#: unfold/application.py:125 unfold/window.py:408
+#: unfold/application.py:123 unfold/window.py:407
 msgid "Extract to"
 msgstr "Extreu a"
 
-#: unfold/application.py:126 unfold/dialogs.py:23 unfold/dialogs.py:37
-#: unfold/dialogs.py:50 unfold/dialogs.py:65 unfold/dialogs.py:106
-#: unfold/dialogs.py:192 unfold/window.py:358 unfold/window.py:410
+#: unfold/application.py:124 unfold/dialogs.py:23 unfold/dialogs.py:37
+#: unfold/dialogs.py:50 unfold/dialogs.py:69 unfold/dialogs.py:130
+#: unfold/dialogs.py:216 unfold/window.py:357 unfold/window.py:409
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#: unfold/application.py:126 unfold/window.py:126 unfold/window.py:410
+#: unfold/application.py:124 unfold/window.py:125 unfold/window.py:409
 msgid "Extract"
 msgstr "Extreu"
 
@@ -93,7 +89,7 @@ msgstr "Voleu substituir-los pels que hi ha a l'arxiu?"
 msgid "Skip"
 msgstr "Omet"
 
-#: unfold/dialogs.py:38 unfold/dialogs.py:294
+#: unfold/dialogs.py:38 unfold/dialogs.py:320
 msgid "Replace"
 msgstr "Substitueix"
 
@@ -113,108 +109,108 @@ msgstr "Aquest arxiu està protegit amb contrasenya."
 msgid "OK"
 msgstr "D'acord"
 
-#: unfold/dialogs.py:104
+#: unfold/dialogs.py:128
 msgid "Create Archive"
 msgstr "Crea un arxiu"
 
-#: unfold/dialogs.py:107
+#: unfold/dialogs.py:131
 msgid "Create"
 msgstr "Crea"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Files…"
 msgstr "Afegeix fitxers…"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Folder…"
 msgstr "Afegeix una carpeta…"
 
-#: unfold/dialogs.py:134
+#: unfold/dialogs.py:158
 msgid "Remove"
 msgstr "Suprimeix"
 
-#: unfold/dialogs.py:148
+#: unfold/dialogs.py:172
 msgid "Select a folder"
 msgstr "Seleccioneu una carpeta"
 
-#: unfold/dialogs.py:152
+#: unfold/dialogs.py:176
 msgid "Optional"
 msgstr "Opcional"
 
-#: unfold/dialogs.py:153
+#: unfold/dialogs.py:177
 msgid "Show"
 msgstr "Mostra"
 
-#: unfold/dialogs.py:159
+#: unfold/dialogs.py:183
 msgid "Password"
 msgstr "Contrasenya"
 
-#: unfold/dialogs.py:160 unfold/window.py:202
+#: unfold/dialogs.py:184 unfold/window.py:202
 msgid "Name"
 msgstr "Nom"
 
-#: unfold/dialogs.py:160
+#: unfold/dialogs.py:184
 msgid "Format"
 msgstr "Format"
 
-#: unfold/dialogs.py:161
+#: unfold/dialogs.py:185
 msgid "Location"
 msgstr "Ubicació"
 
-#: unfold/dialogs.py:192
+#: unfold/dialogs.py:216
 msgid "Add"
 msgstr "Afegeix"
 
-#: unfold/dialogs.py:198
+#: unfold/dialogs.py:222
 msgid "Add Files"
 msgstr "Afegeix fitxers"
 
-#: unfold/dialogs.py:201
+#: unfold/dialogs.py:225
 msgid "Add Folder"
 msgstr "Afegeix una carpeta"
 
-#: unfold/dialogs.py:258
+#: unfold/dialogs.py:282
 msgid "Could not open the archive"
 msgstr "No s'ha pogut obrir l'arxiu"
 
-#: unfold/dialogs.py:263
+#: unfold/dialogs.py:287
 msgid "Opening"
 msgstr "Obrint"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "Wrong password"
 msgstr "Contrasenya incorrecta"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "The password was not accepted."
 msgstr "No s'ha acceptat la contrasenya."
 
-#: unfold/dialogs.py:276
+#: unfold/dialogs.py:301
 msgid "Could not extract"
 msgstr "No s'ha pogut extreure"
 
-#: unfold/dialogs.py:281
+#: unfold/dialogs.py:306
 msgid "Extracting"
 msgstr "S'està extraient"
 
-#: unfold/dialogs.py:293
+#: unfold/dialogs.py:319
 #, python-format
 msgid "“%s” already exists"
 msgstr "“%s” ja existeix"
 
-#: unfold/dialogs.py:294
+#: unfold/dialogs.py:320
 msgid "Do you want to replace it?"
 msgstr "Voleu substituir-lo?"
 
-#: unfold/dialogs.py:302
+#: unfold/dialogs.py:328
 msgid "Could not create the archive"
 msgstr "No s'ha pogut crear l'arxiu"
 
-#: unfold/dialogs.py:307
+#: unfold/dialogs.py:333
 msgid "Creating"
 msgstr "S'està creant"
 
-#: unfold/sevenzip.py:70
+#: unfold/sevenzip.py:98
 msgid ""
 "This archive uses a compression method that 7-Zip cannot read.\n"
 "For rar archives, install the 7zip-rar package."
@@ -282,11 +278,11 @@ msgstr "Carpeta"
 msgid "Binary"
 msgstr "Binari"
 
-#: unfold/window.py:119
+#: unfold/window.py:118
 msgid "About"
 msgstr "Quant a"
 
-#: unfold/window.py:121
+#: unfold/window.py:120
 msgid "Quit"
 msgstr "Surt"
 
@@ -336,31 +332,31 @@ msgid_plural "%d items"
 msgstr[0] "%d element"
 msgstr[1] "%d elements"
 
-#: unfold/window.py:356
+#: unfold/window.py:355
 msgid "Open Archive"
 msgstr "Obre un arxiu"
 
-#: unfold/window.py:358
+#: unfold/window.py:357
 msgid "Open"
 msgstr "Obre"
 
-#: unfold/window.py:360
+#: unfold/window.py:359
 msgid "Archives"
 msgstr "Arxius"
 
-#: unfold/window.py:364
+#: unfold/window.py:363
 msgid "All files"
 msgstr "Tots els fitxers"
 
-#: unfold/window.py:403
+#: unfold/window.py:402
 msgid "Could not open the file"
 msgstr "No s'ha pogut obrir el fitxer"
 
-#: unfold/window.py:414
+#: unfold/window.py:413
 #, python-format
 msgid "Extract into a folder named “%s”"
 msgstr "Extreu en una carpeta anomenada «%s»"
 
-#: unfold/window.py:436
+#: unfold/window.py:435
 msgid "Could not open the folder"
 msgstr "No s'ha pogut obrir la carpeta"

@@ -7,32 +7,28 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2026-10-12 17:06+0100\n"
-"PO-Revision-Date: 2026-10-17 10:50+0000\n"
+"POT-Creation-Date: 2026-12-07 13:57+0000\n"
+"PO-Revision-Date: 2026-12-07 14:42+0000\n"
 "Last-Translator: Marek Hladík <mhladik@seznam.cz>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: data/org.x.unfold.desktop.in:2
-msgid "Unfold"
-msgstr "Rozbalit"
-
-#: data/org.x.unfold.desktop.in:3
+#: data/org.x.unfold.desktop.in:2 unfold/window.py:107 unfold/window.py:116
 msgid "Archive Manager"
 msgstr "Správce archivů"
 
-#: data/org.x.unfold.desktop.in:4 unfold/application.py:159
+#: data/org.x.unfold.desktop.in:3 unfold/application.py:147
 msgid "Create, browse and extract archives"
 msgstr "Vytvářejte, procházejte a rozbalujte archivy"
 
-#: data/org.x.unfold.desktop.in:10
-msgid "archive;zip;tar;7z;rar;compress;extract;unzip;"
-msgstr "archiv;zip;tar;7z;rar;komprimovat;extrahovat;rozbalit;"
+#: data/org.x.unfold.desktop.in:9
+msgid "unfold;archive;zip;tar;7z;rar;compress;extract;unzip;"
+msgstr "unfold;archivovat;zip;tar;7z;rar;komprimovat;extrahovat;rozbalit;"
 
 #: data/nemo/unfold-compress.nemo_action.in:2
 msgid "Compress..."
@@ -58,17 +54,17 @@ msgstr "Rozbalit do…"
 msgid "Extract the selected archive"
 msgstr "Rozbalit vybraný archiv"
 
-#: unfold/application.py:125 unfold/window.py:408
+#: unfold/application.py:123 unfold/window.py:407
 msgid "Extract to"
 msgstr "Rozbalit do"
 
-#: unfold/application.py:126 unfold/dialogs.py:23 unfold/dialogs.py:37
-#: unfold/dialogs.py:50 unfold/dialogs.py:65 unfold/dialogs.py:106
-#: unfold/dialogs.py:192 unfold/window.py:358 unfold/window.py:410
+#: unfold/application.py:124 unfold/dialogs.py:23 unfold/dialogs.py:37
+#: unfold/dialogs.py:50 unfold/dialogs.py:69 unfold/dialogs.py:130
+#: unfold/dialogs.py:216 unfold/window.py:357 unfold/window.py:409
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: unfold/application.py:126 unfold/window.py:126 unfold/window.py:410
+#: unfold/application.py:124 unfold/window.py:125 unfold/window.py:409
 msgid "Extract"
 msgstr "Rozbalit"
 
@@ -92,7 +88,7 @@ msgstr "Chcete stávající soubory nahradit soubory z archivu?"
 msgid "Skip"
 msgstr "Přeskočit"
 
-#: unfold/dialogs.py:38 unfold/dialogs.py:294
+#: unfold/dialogs.py:38 unfold/dialogs.py:320
 msgid "Replace"
 msgstr "Nahradit"
 
@@ -106,258 +102,263 @@ msgstr "Špatné heslo. Zkuste to znovu."
 
 #: unfold/dialogs.py:49
 msgid "This archive is protected by a password."
-msgstr ""
+msgstr "Tento archiv je chráněn heslem."
 
 #: unfold/dialogs.py:50
 msgid "OK"
-msgstr ""
+msgstr "Ok"
 
-#: unfold/dialogs.py:104
+#: unfold/dialogs.py:128
 msgid "Create Archive"
-msgstr ""
+msgstr "Vytvořit archiv"
 
-#: unfold/dialogs.py:107
+#: unfold/dialogs.py:131
 msgid "Create"
-msgstr ""
+msgstr "Vytvořit"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Files…"
-msgstr ""
+msgstr "Přidat soubory…"
 
-#: unfold/dialogs.py:133
+#: unfold/dialogs.py:157
 msgid "Add Folder…"
-msgstr ""
+msgstr "Přidat složku…"
 
-#: unfold/dialogs.py:134
+#: unfold/dialogs.py:158
 msgid "Remove"
-msgstr ""
+msgstr "Odebrat"
 
-#: unfold/dialogs.py:148
+#: unfold/dialogs.py:172
 msgid "Select a folder"
-msgstr ""
+msgstr "Vyberte složku"
 
-#: unfold/dialogs.py:152
+#: unfold/dialogs.py:176
 msgid "Optional"
-msgstr ""
+msgstr "Volitelné"
 
-#: unfold/dialogs.py:153
+#: unfold/dialogs.py:177
 msgid "Show"
-msgstr ""
+msgstr "Zobrazit"
 
-#: unfold/dialogs.py:159
+#: unfold/dialogs.py:183
 msgid "Password"
-msgstr ""
+msgstr "Heslo"
 
-#: unfold/dialogs.py:160 unfold/window.py:202
+#: unfold/dialogs.py:184 unfold/window.py:202
 msgid "Name"
-msgstr ""
+msgstr "Název"
 
-#: unfold/dialogs.py:160
+#: unfold/dialogs.py:184
 msgid "Format"
-msgstr ""
+msgstr "Formát"
 
-#: unfold/dialogs.py:161
+#: unfold/dialogs.py:185
 msgid "Location"
-msgstr ""
+msgstr "Umístění"
 
-#: unfold/dialogs.py:192
+#: unfold/dialogs.py:216
 msgid "Add"
-msgstr ""
+msgstr "Přidat"
 
-#: unfold/dialogs.py:198
+#: unfold/dialogs.py:222
 msgid "Add Files"
-msgstr ""
+msgstr "Přidat soubory"
 
-#: unfold/dialogs.py:201
+#: unfold/dialogs.py:225
 msgid "Add Folder"
-msgstr ""
+msgstr "Přidat složku"
 
-#: unfold/dialogs.py:258
+#: unfold/dialogs.py:282
 msgid "Could not open the archive"
-msgstr ""
+msgstr "Archiv se nepodařilo otevřít"
 
-#: unfold/dialogs.py:263
+#: unfold/dialogs.py:287
 msgid "Opening"
-msgstr ""
+msgstr "Otevírání"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "Wrong password"
-msgstr ""
+msgstr "Chybné heslo"
 
-#: unfold/dialogs.py:273
+#: unfold/dialogs.py:298
 msgid "The password was not accepted."
-msgstr ""
+msgstr "Heslo nebylo přijato."
 
-#: unfold/dialogs.py:276
+#: unfold/dialogs.py:301
 msgid "Could not extract"
-msgstr ""
+msgstr "Rozbalení se nepodařilo"
 
-#: unfold/dialogs.py:281
+#: unfold/dialogs.py:306
 msgid "Extracting"
-msgstr ""
+msgstr "Rozbalování"
 
-#: unfold/dialogs.py:293
+#: unfold/dialogs.py:319
 #, python-format
 msgid "“%s” already exists"
-msgstr ""
+msgstr "„%s“ již existuje"
 
-#: unfold/dialogs.py:294
+#: unfold/dialogs.py:320
 msgid "Do you want to replace it?"
-msgstr ""
+msgstr "Chcete jej nahradit?"
 
-#: unfold/dialogs.py:302
+#: unfold/dialogs.py:328
 msgid "Could not create the archive"
-msgstr ""
+msgstr "Archiv nelze vytvořit"
 
-#: unfold/dialogs.py:307
+#: unfold/dialogs.py:333
 msgid "Creating"
-msgstr ""
+msgstr "Vytváření"
 
-#: unfold/sevenzip.py:70
+#: unfold/sevenzip.py:98
 msgid ""
 "This archive uses a compression method that 7-Zip cannot read.\n"
 "For rar archives, install the 7zip-rar package."
 msgstr ""
+"Tento archiv využívá metodu komprese, kterou program 7-Zip nedokáže "
+"přečíst.\n"
+"V případě archivů RAR nainstalujte balíček 7zip-rar."
 
 #: unfold/window.py:67 unfold/window.py:75
 msgid "Program"
-msgstr ""
+msgstr "Aplikace"
 
 #: unfold/window.py:68
 msgid "Audio"
-msgstr ""
+msgstr "Zvuk"
 
 #: unfold/window.py:69
 msgid "Font"
-msgstr ""
+msgstr "Písmo"
 
 #: unfold/window.py:70
 msgid "Image"
-msgstr ""
+msgstr "Obrázek"
 
 #: unfold/window.py:71
 msgid "Archive"
-msgstr ""
+msgstr "Archiv"
 
 #: unfold/window.py:72
 msgid "Markup"
-msgstr ""
+msgstr "Značka"
 
 #: unfold/window.py:73 unfold/window.py:74
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: unfold/window.py:76
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: unfold/window.py:77
 msgid "Contacts"
-msgstr ""
+msgstr "Kontakty"
 
 #: unfold/window.py:78
 msgid "Calendar"
-msgstr ""
+msgstr "Kalendář"
 
 #: unfold/window.py:79
 msgid "Document"
-msgstr ""
+msgstr "Dokument"
 
 #: unfold/window.py:80
 msgid "Presentation"
-msgstr ""
+msgstr "Prezentace"
 
 #: unfold/window.py:81
 msgid "Spreadsheet"
-msgstr ""
+msgstr "Tabulka"
 
 #: unfold/window.py:88
 msgid "Folder"
-msgstr ""
+msgstr "Složka"
 
 #: unfold/window.py:91
 msgid "Binary"
-msgstr ""
+msgstr "Binární"
 
-#: unfold/window.py:119
+#: unfold/window.py:118
 msgid "About"
-msgstr ""
+msgstr "O aplikaci"
 
-#: unfold/window.py:121
+#: unfold/window.py:120
 msgid "Quit"
-msgstr ""
+msgstr "Ukončit"
 
 #: unfold/window.py:157
 msgid "Open an archive or create a new one"
-msgstr ""
+msgstr "Otevření archivu nebo vytvoření nového"
 
 #: unfold/window.py:161
 msgid "Open…"
-msgstr ""
+msgstr "Otevřít…"
 
 #: unfold/window.py:161
 msgid "Create…"
-msgstr ""
+msgstr "Vytvořit…"
 
 #: unfold/window.py:178
 msgid "Scroll left"
-msgstr ""
+msgstr "Posun doleva"
 
 #: unfold/window.py:181
 msgid "Scroll right"
-msgstr ""
+msgstr "Posun doprava"
 
 #: unfold/window.py:215
 msgid "Size"
-msgstr ""
+msgstr "Velikost"
 
 #: unfold/window.py:220
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 #: unfold/window.py:224
 msgid "Modified"
-msgstr ""
+msgstr "Změněno"
 
 #: unfold/window.py:262
 #, python-format
 msgid "%d item selected"
 msgid_plural "%d items selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Vybrána %d položka"
+msgstr[1] "Vybrány %d položky"
+msgstr[2] "Vybráno %d položek"
 
 #: unfold/window.py:265
 #, python-format
 msgid "%d item"
 msgid_plural "%d items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d položka"
+msgstr[1] "%d položky"
+msgstr[2] "%d položek"
 
-#: unfold/window.py:356
+#: unfold/window.py:355
 msgid "Open Archive"
-msgstr ""
+msgstr "Otevřít archiv"
 
-#: unfold/window.py:358
+#: unfold/window.py:357
 msgid "Open"
-msgstr ""
+msgstr "Otevřít"
 
-#: unfold/window.py:360
+#: unfold/window.py:359
 msgid "Archives"
-msgstr ""
+msgstr "Archivy"
 
-#: unfold/window.py:364
+#: unfold/window.py:363
 msgid "All files"
-msgstr ""
+msgstr "Všechny soubory"
 
-#: unfold/window.py:403
+#: unfold/window.py:402
 msgid "Could not open the file"
-msgstr ""
+msgstr "Soubor se nepodařilo otevřít"
 
-#: unfold/window.py:414
+#: unfold/window.py:413
 #, python-format
 msgid "Extract into a folder named “%s”"
-msgstr ""
+msgstr "Rozbalit do složky s názvem „%s“"
 
-#: unfold/window.py:436
+#: unfold/window.py:435
 msgid "Could not open the folder"
-msgstr ""
+msgstr "Složku se nepodařilo otevřít"
